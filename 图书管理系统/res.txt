@@ -1,0 +1,6 @@
+BOOK B001 C++Primer StanleyLippman 人民邮电出版社 1 9787115123456
+MAGAZINE M001 计算机学报 编辑部 中科院 1 2026-01
+EBOOK E001 深入理解计算机系统 RandalBryant 机械工业出版社 1 https://example.com/csapp
+USER STUDENT S001 张三 计算机学院 5
+USER TEACHER T001 李四 软件学院 10
+BORROW S001 B001 1792505467
